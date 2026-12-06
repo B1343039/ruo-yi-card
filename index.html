@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="高如億 Luciana｜長庚大學工商管理學系。資料分析、營運管理與專案協作。">
+<meta property="og:title" content="高如億 Luciana｜個人名片">
+<meta property="og:description" content="長庚大學工商管理學系。資料分析、營運管理與專案協作。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#181423">
+<title>高如億 Luciana｜個人名片</title>
+<style>
+:root { color-scheme:dark; --ink:#faf5ed; --muted:#c9bfd4; --gold:#f3d187; --line:#514459; --surface:#241c32; }
+* { box-sizing:border-box }
+body { margin:0; background:radial-gradient(ellipse at 85% 0,#39294d 0,transparent 55%),#171320; color:var(--ink); font:1rem/1.7 "PingFang TC","Noto Sans TC",system-ui,sans-serif }
+main { width:min(960px,calc(100% - 40px)); margin:0 auto; padding:clamp(26px,6vw,72px) 0 28px }
+.hero { position:relative; isolation:isolate; overflow:hidden; padding:clamp(24px,6vw,60px); border:1px solid #64536c; border-radius:26px; background:linear-gradient(120deg,#2b203c,#1c1728 72%); box-shadow:0 24px 65px #0f0b1966 }
+.eyebrow { color:var(--gold); letter-spacing:.15em; font-size:.875rem; margin:0 0 16px }
+h1,h2,h3,p { margin:0 }
+h1 { font:700 clamp(3rem,8vw,6rem)/1.13 "Songti TC","Noto Serif TC",serif; letter-spacing:.04em }
+.english { font:italic clamp(1.5rem,4vw,2.55rem)/1.35 Georgia,serif; color:var(--gold); margin:8px 0 20px }
+.role { font-size:1.08rem; font-weight:650 }
+.intro { color:var(--muted); max-width:36em; margin-top:12px }
+.actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px }
+.action { min-height:46px; padding:10px 16px; display:inline-flex; align-items:center; justify-content:center; border-radius:10px; border:1px solid #8d7697; color:var(--ink); background:#241c32; text-decoration:none; font:inherit; font-weight:650; cursor:pointer }
+.primary { color:#201726; background:var(--gold); border-color:var(--gold) }
+.action:hover { filter:brightness(1.16) } :focus-visible { outline:3px solid #ffe6ab; outline-offset:4px }
+.orbit { position:absolute; z-index:-1; pointer-events:none; width:clamp(130px,30vw,290px); aspect-ratio:1; right:4%; top:6%; border:1px solid #987b9b66; border-radius:50%; display:grid; place-items:center; color:#dab37055; font:italic clamp(3rem,10vw,8rem) Georgia,serif; transform:rotate(-17deg) }
+.orbit::before,.orbit::after { content:""; position:absolute; inset:12%; border-radius:50%; border:1px solid #a386a44d }
+.orbit::after { inset:25% }
+section { margin-top:36px }
+h2 { font-size:1.3rem; margin-bottom:14px }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
+.tile { border:1px solid var(--line); border-radius:16px; padding:20px; background:var(--surface) }
+.tile strong { display:block; color:var(--gold); font:1.8rem/1.3 Georgia,serif; margin-bottom:10px }
+h3 { font-size:1rem; margin-bottom:6px }
+.tile p,footer { color:var(--muted) }
+.tags { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0 }
+.tags li { padding:5px 13px; background:#2c223a; border:1px solid var(--line); border-radius:30px; color:#e7dded }
+footer { border-top:1px solid var(--line); margin-top:36px; padding-top:16px; font-size:.875rem }
+#status { color:var(--gold); margin-top:8px }
+#status:empty { margin:0 }
+[hidden] { display:none }
+@media(max-width:580px) { .grid { grid-template-columns:1fr } .orbit { right:-16px; top:14px; opacity:.6 } }
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<div class="orbit" aria-hidden="true">L</div>
+<p class="eyebrow">務實理絡客</p>
+<h1>高如億</h1>
+<p class="english" lang="en">Luciana · Ju-Yi Kao</p>
+<p class="role">長庚大學工商管理學系</p>
+<p class="intro">我喜歡把零散的資料整理成可採取行動的資訊，關注商業分析、供應鏈與營運管理。</p>
+<div class="actions">
+<a class="action primary" href="https://www.linkedin.com/in/ju-yi-kao-962b3343b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="action" download="Ju-Yi-Kao.vcf" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3A%E9%AB%98%3B%E5%A6%82%E5%84%84%3B%3B%3B%0D%0AFN%3A%E9%AB%98%E5%A6%82%E5%84%84%0D%0AORG%3A%E9%95%B7%E5%BA%9A%E5%A4%A7%E5%AD%B8%0D%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fju-yi-kao-962b3343b%2F%0D%0AEND%3AVCARD%0D%0A">儲存聯絡人</a>
+<button class="action" id="share" hidden type="button">分享名片</button>
+</div>
+<p id="status" role="status"></p>
+</header>
+<section aria-labelledby="highlights">
+<h2 id="highlights">經歷與專案</h2>
+<div class="grid">
+<article class="tile"><strong>60+</strong><h3>資料處理與應用課程助教</h3><p>協助超過 60 位學生練習 Excel，建立作業回饋與複查流程。</p></article>
+<article class="tile"><strong>前 2 名</strong><h3>圖書館資料庫專案</h3><p>與四人團隊使用 MS Access 建置圖書館資料庫，設計資料表和查詢，在全班十組中獲評前兩名。</p></article>
+<article class="tile"><strong>PMA</strong><h3>專案助理認證</h3><p>完成專案排程與資源配置訓練。曾擔任系學會活動長，帶領約 20 人籌辦表演活動。</p></article>
+</div>
+</section>
+<section aria-labelledby="skills">
+<h2 id="skills">技能</h2>
+<ul class="tags"><li>Excel</li><li>樞紐分析</li><li>Solver</li><li>SQL 基礎</li><li>MS Access</li><li>專案規劃</li></ul>
+</section>
+<footer>高如億 · Luciana · 台灣桃園</footer>
+</main>
+<script>
+const shareButton = document.getElementById('share');
+const status = document.getElementById('status');
+const isOnline = ['https:', 'http:'].includes(location.protocol);
+shareButton.hidden = !isOnline;
+shareButton.addEventListener('click', async () => {
+  const url = new URL(location.pathname, location.origin).href;
+  status.textContent = '';
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: document.title, url });
+      return;
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    status.textContent = '已複製名片網址';
+  } catch {
+    status.textContent = '可以從瀏覽器網址列複製名片網址。';
+  }
+});
+</script>
+</body>
+</html>
